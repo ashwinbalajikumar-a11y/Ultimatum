@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract fluid intelligence visual",
+      "imageUrl": "https://picsum.photos/seed/omnis1/1200/800",
+      "imageHint": "abstract neural"
+    },
+    {
+      "id": "agent-avatar",
+      "description": "AI Agent glowing persona",
+      "imageUrl": "https://picsum.photos/seed/omnis2/200/200",
+      "imageHint": "ai robot"
+    },
+    {
+      "id": "enterprise-bridge",
+      "description": "Visual representation of data bridging systems",
+      "imageUrl": "https://picsum.photos/seed/omnis3/800/600",
+      "imageHint": "data connection"
+    }
+  ]
+}
